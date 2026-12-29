@@ -2,6 +2,8 @@
 
 A card that opens on their phone, asks one question, and has a Yes and a No button. Change five lines, turn on GitHub Pages, text the link.
 
+**[Open a sample card](https://chriswu132.github.io/will-you-be-my-valentine-yes-no/)**, as they would see it.
+
 - **What it is:** a static page in plain HTML, CSS and JavaScript. No server, no account for the person who opens it, no tracking.
 - **Free here:** the whole card: your names, your question, what they read after a yes or a no, flowers, and a piano piece.
 - **Install:** fork it, edit `words.js` in the browser, turn on Pages. No code to write.
@@ -35,7 +37,7 @@ The question can be anything that yes or no can answer: "Dinner on Friday?", "Wi
 
 **Before you send it:** your fork and the page are public. Use first names, and leave out phone numbers and addresses.
 
-**To look first,** download the files and open `index.html` in a browser.
+**To look first,** [open the sample card](https://chriswu132.github.io/will-you-be-my-valentine-yes-no/).
 
 ## The No button works
 

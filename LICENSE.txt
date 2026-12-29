@@ -1,0 +1,12 @@
+VALENTINE CARD LICENSE
+
+Copyright (c) 2026 Anvol, Inc.
+
+You may copy, fork, change and publish this card, for yourself or for someone else, paid or not. No credit is needed.
+You may not sell or give away the card itself, or a changed version of it, as a template, a card maker or a similar product. A fork on GitHub with your own words in it is fine.
+
+The software is provided "as is", without warranty of any kind. Anvol, Inc. is not liable for any claim or damage that comes from using it. You are responsible for what you write on it.
+
+WHAT COMES FROM OTHERS
+- fonts/: La Belle Aurore (c) 2010 Kimberly Geswein, and Instrument Sans (c) 2022 The Instrument Sans Project Authors. SIL Open Font License 1.1, in fonts/OFL.txt.
+- music/nocturne.mp3: Chopin, Nocturne Op. 9 No. 2, played by Frank Levy. A Musopen recording in the public domain, shortened and leveled. Source: https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_(Frank_Levy).flac

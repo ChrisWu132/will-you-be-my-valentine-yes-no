@@ -7,7 +7,7 @@ A card that opens on their phone, asks one question, and has a Yes and a No butt
 - **What it is:** a static page in plain HTML, CSS and JavaScript. No server, no account for the person who opens it, no tracking.
 - **Free here:** the whole card: your names, your question, what they read after a yes or a no, flowers, and a piano piece.
 - **Install:** fork it, edit `words.js` in the browser, turn on Pages. No code to write.
-- **Paid:** nothing in this repository. On our site the same card needs no GitHub, shows you the answer, and is free too; $5 once adds photos, an opening day and 2 years.
+- **Paid:** nothing in this repository. On our site the same card needs no GitHub, shows you the answer, and is free too; $6.99 once adds photos, an opening day and an address you choose, with no end date.
 - **Where:** https://anvolworks.com/love-page/will-you-be-my-valentine?ref=github-will-you-be-my-valentine-yes-no
 
 ![The card closed, the question with a Yes and a No, the page after a no, and the flowers after a yes](docs/card.png)
